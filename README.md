@@ -45,6 +45,6 @@ docker run --rm cve-2025-68664 python workaround.py
 Para repetir a demonstração do zero, basta rodar `./unpatch.sh` de novo.
 
 Observação: os scripts `patch.sh`/`unpatch.sh` reescrevem a versão do
-`langchain-core` no `requirements.txt`. O estado versionado no git é sempre a
+`langchain-core` no `requirements.txt`. O estado versionado no git eh sempre a
 versão vulnerável (`0.3.80`); se depois de testar o `requirements.txt` ficar em
-`0.3.81`, é só rodar `git restore CVE-2025-68664/requirements.txt`.
+`0.3.81`, eh só rodar `git restore CVE-2025-68664/requirements.txt`.
